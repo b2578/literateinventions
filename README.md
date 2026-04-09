@@ -1,5 +1,7 @@
 # literateinventions
 b
+step 0
+go to https://github.com/b2578/55GMS
 step1
 make a github account
 step2
