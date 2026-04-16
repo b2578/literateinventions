@@ -1,7 +1,7 @@
 # literateinventions
 b
 step 0
-go to https://github.com/b2578/55GMS
+go to https://github.com/bananaboiii-54/55GMS
 step1
 make a github account
 step2
