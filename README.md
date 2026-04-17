@@ -24,4 +24,4 @@ step8
 follow the link in the port
 step9
 hit the button to go into the site
-note the text in the proxy is invisible, i have no plans to change that
+
